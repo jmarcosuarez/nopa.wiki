@@ -10,7 +10,7 @@ In a sense, we are passing specific validations via a config object to our HOC. 
 1. Validating after submitting the form means to send an array of items as an input and validate that all are valid. Prior to sending the form.
 2. Dynamic onChange or onBlur validations: In the case of onChange validations means passing the input name/value to the spected library. Any error will show instantly and while the user is still typing in the form field.
 The HOC also needs to be passed in a submit function callback. This action in connected to redux and so it exist in the action folder (the user action creator file). OnLogInUser  is the function that is called when sending the login form and pretends to make an auth call to the server with a fixed success callback returned, afterwards it will: 
-1. Save the form data to the redux store
-2. Redirect the user to the “/statement ” route – as if logging was successful
-3. Fetch the data we need for the statement's list
+    1. Save the form data to the redux store
+    2. Redirect the user to the “/statement ” route – as if logging was successful
+    3. Fetch the data we need for the statement's list
 Also, the user needs to pass a values object into the form that contains the form state. In this case I left the form state as local in the LoginPage.js file in the containers folder, but it could have been placed as well in the redux store.
