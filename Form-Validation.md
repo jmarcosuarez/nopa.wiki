@@ -12,5 +12,6 @@ In a sense, we are passing specific validations via a config object to our HOC. 
 The HOC also needs to be passed in a submit function callback. This action in connected to redux and so it exist in the action folder (the user action creator file). OnLogInUser  is the function that is called when sending the login form and pretends to make an auth call to the server with a fixed success callback returned, afterwards it will: 
     1. Save the form data to the redux store
     2. Redirect the user to the “/statement ” route – as if logging was successful
-    3. Fetch the data we need for the statement's list
+    3. Fetch the data we need for the statement's list.
+
 Also, the user needs to pass a values object into the form that contains the form state. In this case I left the form state as local in the LoginPage.js file in the containers folder, but it could have been placed as well in the redux store.
