@@ -14,11 +14,11 @@ With CSS Modules, all class names are locally scoped by default. This means no m
 ### PostCSS plugins used: 
 1. autoprefixer: automatic vendor prefixes. Vendor prefixes are automatically added (and removed if deprecated/useless depending on your browser scope) using autoprefixer).
 2. Postcss-cssnext: Is a PostCSS plugin that helps you to use the latest CSS syntax today. It transforms new CSS specs into more compatible CSS so you don't need to wait for browser support. Through postcss-cssnext I got support for the rest of the gaps left by missing Sass features, for example:
-variables
-    1. Nested classes
-    2. Mixins, Color functions
-    3. Postcss-import: To get Sass-style @imports I used the postcss-import plugin. It helps on how organize the files using the inlining of @imports.
-    4. cssnano for code optimization. 
+    1. Variables
+    2. Nested classes
+    3. Mixins, Color functions
+3. Postcss-import: To get Sass-style @imports I used the postcss-import plugin. It helps on how organize the files using the inlining of @imports.
+4. cssnano for code optimization. 
 
 ### Bootstrap
 I am loading Bootstrap styles and scripts in the Webpack2 bundle. Configuration file is _.bootstraprc_ file and it allows us to exactly define which parts of bootstrap to include. For example, if you are only using forms and buttons, you may leave unrelated features out of the bundle and only include those. Bundle size is reduced considerably this way. See bootstrap-loader at _https://github.com/shakacode/bootstrap-loader_
